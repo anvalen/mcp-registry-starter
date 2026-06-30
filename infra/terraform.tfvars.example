@@ -1,0 +1,9 @@
+location    = "usgovvirginia"
+environment = "dev"
+name_prefix = "mcpreg-dev"
+
+# Must be globally unique and lowercase alphanumeric only.
+acr_name = "acrmcpregdev001"
+
+image_name = "mcp-registry"
+image_tag  = "latest"

@@ -1,0 +1,9 @@
+.git
+.github
+.terraform
+terraform.tfstate
+terraform.tfstate.*
+__pycache__/
+*.pyc
+.vscode/
+README.md
