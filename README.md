@@ -83,3 +83,5 @@ Restrict MCP access to registry servers: Registry only
 - Container App uses a managed identity with `AcrPull`.
 - Registry API is public because GitHub Copilot must be able to fetch it.
 - Administrative changes are made through pull requests to `servers.json`.
+
+- 
